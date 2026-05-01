@@ -1,1 +1,2 @@
 # assignment5
+A custom Employee class stores the employee number and hourly rate while the heap is managed through an ArrayList with manual implementations of insert and delete operations for heapify-up and heapify-down operations. The heap maintains ordering based on employee number which is used as the key. For sorting, a separate heap instance is used to repeatedly extract the minimum element and produces an ascending order list. 
